@@ -1,6 +1,49 @@
 {
-  "scanned_at": "2026-12-12T04:44:37",
-  "total_matching_flights": 0,
-  "best_per_leg_usd": null,
-  "offers": []
+  "scanned_at": "2026-12-13T03:30:03",
+  "total_matching_flights": 2,
+  "best_per_leg_usd": 543.0,
+  "offers": [
+    {
+      "provider": "Skyscanner / Turismocity / Cheapflights",
+      "trip_type": "oneway_outbound",
+      "origin": "BUE",
+      "destination": "MIA",
+      "outbound_date": "2027-02-05",
+      "inbound_date": null,
+      "departure_time": "23:35",
+      "return_departure_time": null,
+      "airline": "LATAM",
+      "stops": 1,
+      "carry_on_included": true,
+      "price_usd": 543.0,
+      "price_per_leg_usd": 543.0,
+      "skyscanner_url": "https://www.skyscanner.com.ar/transporte/vuelos/buea/mia/270205/?adultsv2=1&cabinclass=economy&rtn=0&preferdirects=false&max_stops=1&currency=USD&sortby=price&departure-times=1080-1439",
+      "turismocity_url": "https://www.turismocity.com.ar/vuelos-resultados-a-MIA?from=BUE&departureDate=2027-02-05&oneway=true&adults=1&currency=USD&CarryOn=true&stops=0,1&sort=price",
+      "cheapflights_url": "https://www.cheapflights.com/flight-search/BUE-MIA/2027-02-05?sort=price_a&fs=fc=1;stops=~0,1;takeoff=1800,2359",
+      "selected_booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpxEgoyMDI3LTAyLTA1Ih8KA0VaRRIKMjAyNy0wMi0wNRoDQVRMKgJETDIDMjc4IiAKA0FUTBIKMjAyNy0wMi0wNhoDTUlBKgJETDIEMTU4OSgCQBJIF1AAWBdqDQgCEgkvbS8wMWx5NW1yBwgBEgNNSUFAAUgBcAGCAQsI____________AZgBArIBCjIIL20vMGIzeXI&tfu=CnRDalJJVDFoS1JFWkdReTAyVm1kQlMwTTBRVkZDUnkwdExTMHRMUzB0TFhCcWNuRXhPVUZCUVVGQlIzTmxSVkpuVDA1SWFVZEJFZ3hFVERJM09IeEVUREUxT0RrYUN3alZwd01RQWhvRFZWTkVPQnh3MWFjRBIGCAAgAigBIgA&hl=es-419&gl=AR&curr=USD",
+      "raw_summary": "11:35 p.m. | – | 12:46 a.m.+2 | DeltaLATAM",
+      "found_at": "2026-12-13T03:29:34"
+    },
+    {
+      "provider": "Skyscanner / Turismocity / Cheapflights",
+      "trip_type": "oneway_outbound",
+      "origin": "BUE",
+      "destination": "MIA",
+      "outbound_date": "2027-02-05",
+      "inbound_date": null,
+      "departure_time": "23:05",
+      "return_departure_time": null,
+      "airline": "Arajet",
+      "stops": 1,
+      "carry_on_included": true,
+      "price_usd": 681.0,
+      "price_per_leg_usd": 681.0,
+      "skyscanner_url": "https://www.skyscanner.com.ar/transporte/vuelos/buea/mia/270205/?adultsv2=1&cabinclass=economy&rtn=0&preferdirects=false&max_stops=1&currency=USD&sortby=price&departure-times=1080-1439",
+      "turismocity_url": "https://www.turismocity.com.ar/vuelos-resultados-a-MIA?from=BUE&departureDate=2027-02-05&oneway=true&adults=1&currency=USD&CarryOn=true&stops=0,1&sort=price",
+      "cheapflights_url": "https://www.cheapflights.com/flight-search/BUE-MIA/2027-02-05?sort=price_a&fs=fc=1;stops=~0,1;takeoff=1800,2359",
+      "selected_booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpxEgoyMDI3LTAyLTA1Ih8KA0VaRRIKMjAyNy0wMi0wNRoDQVRMKgJETDIDMjc4IiAKA0FUTBIKMjAyNy0wMi0wNhoDTUlBKgJETDIEMTU4OSgCQBJIF1AAWBdqDQgCEgkvbS8wMWx5NW1yBwgBEgNNSUFAAUgBcAGCAQsI____________AZgBArIBCjIIL20vMGIzeXI&tfu=CnRDalJJVDFoS1JFWkdReTAyVm1kQlMwTTBRVkZDUnkwdExTMHRMUzB0TFhCcWNuRXhPVUZCUVVGQlIzTmxSVkpuVDA1SWFVZEJFZ3hFVERJM09IeEVUREUxT0RrYUN3alZwd01RQWhvRFZWTkVPQnh3MWFjRBIGCAAgAigBIgA&hl=es-419&gl=AR&curr=USD",
+      "raw_summary": "11:05 p.m. | – | 11:15 a.m.+1 | Arajet",
+      "found_at": "2026-12-13T03:29:34"
+    }
+  ]
 }
